@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: documind-config
+  namespace: documind
+data:
+  NODE_ENV: "development"
+  PORT: "3000"
+  AZURE_STORAGE_CONTAINER: "documents"
+  COSMOS_DATABASE: "documind"
+  COSMOS_CONTAINER: "documents"
+  QUEUE_NAME: "document-processing"
